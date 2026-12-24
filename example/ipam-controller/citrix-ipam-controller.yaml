@@ -66,7 +66,7 @@ spec:
      spec:
        serviceAccountName: citrix-ipam-controller
        containers:
-       - image: quay.io/netscaler/netscaler-ipam-controller:2.5.2
+       - image: quay.io/netscaler/netscaler-ipam-controller:2.6.2
          imagePullPolicy: IfNotPresent
          name: citrix-ipam-controller
          env:
