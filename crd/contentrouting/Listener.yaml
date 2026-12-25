@@ -92,6 +92,9 @@ spec:
                     default:
                       type: boolean
                       description: "Only one of the certificate can be marked as default which will be presented if none of the cert matches with the hostname"
+                    ca:
+                      type: boolean
+                      description: "When true, this certificate is bound to the SSL vserver as a CA certificate (client-certificate validation) instead of a server certificate. CA entries are never used as the default or SNI cert. Defaults to false."
                   oneOf:
                   - required: ["preconfigured"]
                   - required: ["secret"]

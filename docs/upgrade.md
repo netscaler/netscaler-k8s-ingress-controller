@@ -71,7 +71,7 @@ If you want to upgrade Netscaler ingress controller to version 1.5.25 by modifyi
                 env: ...
                 args: ...
 
-    You should change the version of the image to version 1.5.25. For example, `quay.io/netscaler/netscaler-k8s-ingress-controller:4.3.22`.
+    You should change the version of the image to version 1.5.25. For example, `quay.io/netscaler/netscaler-k8s-ingress-controller:4.4.2`.
 
 2.  Update the `ClusterRole` as follows:
 

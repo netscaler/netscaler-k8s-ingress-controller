@@ -233,16 +233,16 @@ spec:
                                 items:
                                   type: string
                                   description: "Cipher suite or cipher group name"
-                              interval: {type: integer}
+                              interval: {type: integer, minimum: 1}
                               intervalUnits: {type: string, enum: [SEC, MSEC, MIN]}
-                              respTimeout: {type: integer}
+                              respTimeout: {type: integer, minimum: 1}
                               respTimeoutUnits: {type: string, enum: [SEC, MSEC, MIN]}
-                              downTime: {type: integer}
+                              downTime: {type: integer, minimum: 1}
                               downTimeUnits: {type: string, enum: [SEC, MSEC, MIN]}
-                              retries: {type: integer}
-                              failureRetries: {type: integer}
-                              successRetries: {type: integer}
-                              deviation: {type: integer}
+                              retries: {type: integer, minimum: 1, maximum: 127}
+                              failureRetries: {type: integer, minimum: 0, maximum: 32}
+                              successRetries: {type: integer, minimum: 1, maximum: 32}
+                              deviation: {type: integer, minimum: 0}
                               deviationUnits: {type: string, enum: [SEC, MSEC, MIN]}
                               reverse: {type: boolean}
                               secure: {type: boolean}
