@@ -57,6 +57,8 @@ Deploy the Guestbook application and use the [NetScaler CPX](https://docs.netsca
 
 Click [here](https://github.com/netscaler/netscaler-k8s-ingress-controller/releases) for the release notes of the latest NetScaler ingress controller release.
 
+> **What's new in 4.4.2:** HA configuration-loss protection, zero-downtime certificate rotation, namespace list mode (`WATCH_NAMESPACES`), CA certificates in the Listener CRD (`ca: true`), and net profile settings for PBR (`NS_NETPROFILE_PARAMS`). See the [4.4.2 release notes](https://github.com/netscaler/netscaler-k8s-ingress-controller/releases) for new features and fixed issues.
+
 ## Questions and support
 
 For questions and support the following channels are available:
